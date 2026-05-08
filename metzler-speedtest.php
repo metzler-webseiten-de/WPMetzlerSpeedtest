@@ -3,7 +3,7 @@
  * Plugin Name: Metzler Server Bandwidth Tester
  * Plugin URI: https://metzler-webseiten.de/
  * Description: Misst die tatsächliche Upload- & Download-Bandbreite des Servers (in Mbit/s) über das Cloudflare-Netzwerk und loggt die Ergebnisse.
- * Version: 1.5.1
+ * Version: 1.0.1
  * Author: Tiziano Santo Metzler
  * Text Domain: metzler-bandwidth
  */
